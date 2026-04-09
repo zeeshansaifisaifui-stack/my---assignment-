@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Assignment</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+body{font-family:'Segoe UI',sans-serif;color:#222;}
+nav{display:flex;justify-content:space-between;align-items:center;padding:20px 40px;border-bottom:1px solid #eee;}
+nav .logo{font-weight:700;font-size:20px;}
+nav ul{list-style:none;display:flex;gap:20px;}
+nav ul a{text-decoration:none;color:#222;font-size:14px;}
+
+/* Hero */
+.hero{text-align:center;padding:80px 20px 40px;}
+.hero h1{font-size:2.2rem;line-height:1.3;max-width:600px;margin:0 auto 20px;}
+.hero h1 span.pink{color:#ff6b9d;text-decoration:underline wavy #ff6b9d;}
+.hero h1 span.green{color:#4caf50;text-decoration:underline wavy #4caf50;}
+.hero p{color:#666;max-width:500px;margin:0 auto 30px;font-size:14px;}
+.hero-imgs{display:flex;justify-content:center;gap:15px;flex-wrap:wrap;}
+.hero-imgs img,.hero-imgs .avatar{width:70px;height:70px;border-radius:50%;object-fit:cover;background:#ddd;}
+.avatar{display:flex;align-items:center;justify-content:center;font-size:24px;}
+
+/* Section 2 */
+.section2{display:flex;flex-wrap:wrap;align-items:center;padding:60px 40px;gap:30px;}
+.section2 .text{flex:1;min-width:250px;}
+.section2 .text h2{font-size:1.8rem;font-family:Georgia,serif;margin-bottom:15px;}
+.section2 .text h2 span{color:#ff6b35;}
+.section2 .text p{color:#666;font-size:14px;line-height:1.7;}
+.section2 .text a{display:inline-block;margin-top:15px;font-size:13px;border-bottom:1px solid #222;text-decoration:none;color:#222;}
+.section2 .img-wrap{flex:1;min-width:250px;display:flex;justify-content:center;}
+.section2 .img-wrap .circle-img{width:220px;height:220px;border-radius:50%;background:#ccc;overflow:hidden;}
+.section2 .img-wrap .circle-img img{width:100%;height:100%;object-fit:cover;}
+
+/* Section 3 */
+.section3{display:flex;flex-wrap:wrap-reverse;align-items:center;padding:60px 40px;gap:30px;background:#fafafa;}
+.section3 .img-wrap{flex:1;min-width:250px;display:flex;justify-content:center;}
+.section3 .img-wrap .circle-img{width:220px;height:220px;border-radius:50%;background:#ccc;overflow:hidden;}
+.section3 .img-wrap .circle-img img{width:100%;height:100%;object-fit:cover;}
+.section3 .text{flex:1;min-width:250px;}
+.section3 .text h2{font-size:1.6rem;margin-bottom:15px;}
+.section3 .text p{color:#666;font-size:14px;line-height:1.7;}
+.section3 .text a{display:inline-block;margin-top:15px;font-size:13px;border-bottom:1px solid #222;text-decoration:none;color:#222;}
+
+/* Services */
+.services{padding:60px 40px;}
+.services h2{font-size:1.8rem;margin-bottom:10px;}
+.services h2 span{color:#4caf50;text-decoration:underline wavy #4caf50;}
+.services-list{margin-top:30px;}
+.service-item{display:flex;align-items:center;justify-content:space-between;padding:20px 0;border-bottom:1px solid #eee;}
+.service-item .left{color:#999;font-size:12px;max-width:140px;}
+.service-item .center{font-size:15px;font-weight:500;}
+.service-item .arrow{font-size:20px;color:#222;}
+
+/* Testimonials */
+.testimonials{padding:60px 40px;text-align:center;}
+.testimonials h2{font-size:1.6rem;margin-bottom:40px;}
+.testimonial-box{background:#fff;border:1px solid #eee;border-radius:12px;padding:30px;max-width:500px;margin:0 auto;position:relative;}
+.testimonial-box p{font-size:14px;color:#444;line-height:1.8;}
+.testi-avatars{display:flex;justify-content:center;gap:10px;margin-top:20px;}
+.testi-avatars .av{width:45px;height:45px;border-radius:50%;background:#ddd;}
+
+/* Newsletter */
+.newsletter{background:#e8f5e9;padding:60px 20px;text-align:center;}
+.newsletter h2{font-size:2rem;margin-bottom:10px;}
+.newsletter p{color:#666;font-size:14px;margin-bottom:25px;}
+.newsletter button{background:#111;color:#fff;border:none;padding:14px 32px;border-radius:6px;font-size:15px;cursor:pointer;}
+
+/* Footer */
+footer{background:#fff;padding:40px;display:flex;flex-wrap:wrap;gap:30px;border-top:1px solid #eee;}
+footer .col{flex:1;min-width:130px;}
+footer .col h4{font-size:13px;font-weight:700;margin-bottom:12px;}
+footer .col ul{list-style:none;}
+footer .col ul li{font-size:12px;color:#666;margin-bottom:8px;}
+footer .copy{width:100%;text-align:center;font-size:11px;color:#aaa;margin-top:10px;}
+
+@media(max-width:600px){
+  .hero h1{font-size:1.5rem;}
+  nav ul{display:none;}
+  .section2,.section3{padding:40px 20px;}
+  .services{padding:40px 20px;}
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="logo">Elementum</div>
+  <ul>
+    <li><a href="#">Home</a></li>
+    <li><a href="#">About</a></li>
+    <li><a href="#">Services</a></li>
+    <li><a href="#">Blog</a></li>
+  </ul>
+</nav>
+
+<!-- Hero -->
+<section class="hero">
+  <h1>The <span class="pink">thinkers</span> and doers were <span class="pink">changing</span> the <span class="green">status</span> Quo with</h1>
+  <p>We are a team of strategists, designers, communicators, researchers. Together, we believe that progress only happens when you refuse to play things safe.</p>
+  <div class="hero-imgs">
+    <div class="avatar" style="background:#f0d0b0;">👨</div>
+    <div class="avatar" style="background:#d0e0f0;">👩</div>
+    <div class="avatar" style="background:#d0f0d0;">🧑</div>
+    <div class="avatar" style="background:#f0d0d0;">👨‍💼</div>
+    <div class="avatar" style="background:#e0d0f0;">👩‍💼</div>
+  </div>
+</section>
+
+<!-- Section 2 -->
+<section class="section2">
+  <div class="text">
+    <h2>Tomorrow should<br/>be better than <span>today</span></h2>
+    <p>We are a team of strategists, designers, communicators, researchers. Together, we believe that progress only happens when you refuse to play things safe.</p>
+    <a href="#">Read more ——</a>
+  </div>
+  <div class="img-wrap">
+    <div class="circle-img" style="background:#c8b8a0;display:flex;align-items:center;justify-content:center;font-size:80px;">👔</div>
+  </div>
+</section>
+
+<!-- Section 3 -->
+<section class="section3">
+  <div class="img-wrap">
+    <div class="circle-img" style="background:#b0c8d0;display:flex;align-items:center;justify-content:center;font-size:80px;">💻</div>
+  </div>
+  <div class="text">
+    <h2>See how we can<br/>help you progress</h2>
+    <p>We add a layer of fearless insights and action that allows change makers to accelerate their progress in areas such as brand, design digital, comms and social research.</p>
+    <a href="#">Read more ——</a>
+  </div>
+</section>
+
+<!-- Services -->
+<section class="services">
+  <h2>What we <span>can</span><br/>offer you!</h2>
+  <div class="services-list">
+    <div class="service-item">
+      <span class="left">Office of multiple internal content</span>
+      <span class="center">Collaborative &amp; partnership</span>
+      <span class="arrow">→</span>
+    </div>
+    <div class="service-item">
+      <span class="left">The hanger US Air force digital experimental</span>
+      <span class="center">We talk about our weight</span>
+      <span class="arrow">→</span>
+    </div>
+    <div class="service-item">
+      <span class="left">Delta faucet content, social, digital</span>
+      <span class="center">Piloting digital confidence</span>
+      <span class="arrow">→</span>
+    </div>
+  </div>
+</section>
+
+<!-- Testimonials -->
+<section class="testimonials">
+  <h2>What our customer<br/>says About Us</h2>
+  <div class="testimonial-box">
+    <p>❝ Elementum delivered the site with inline timeline as they requested. In the end, the client found a 50% increase in traffic within days since its launch. They also had an impressive ability to use technologies that the company hadn't used, which have also proved to be easy to use and reliable. ❞</p>
+    <div class="testi-avatars">
+      <div class="av" style="background:#f0c0a0;border-radius:50%;"></div>
+      <div class="av" style="background:#a0c0f0;border-radius:50%;"></div>
+      <div class="av" style="background:#c0f0a0;border-radius:50%;"></div>
+    </div>
+  </div>
+</section>
+
+<!-- Newsletter -->
+<section class="newsletter">
+  <h2>Subscribe to<br/>our newsletter</h2>
+  <p>To make your stay special and even more memorable</p>
+  <button>Subscribe Now</button>
+</section>
+
+<!-- Footer -->
+<footer>
+  <div class="col">
+    <h4>Company</h4>
+    <ul>
+      <li>Home</li><li>Skills</li><li>Stories</li><li>Blog</li>
+    </ul>
+  </div>
+  <div class="col">
+    <h4>Terms &amp; Policies</h4>
+    <ul>
+      <li>Privacy Policy</li><li>Terms &amp; Conditions</li><li>Admin</li><li>Accessibility</li>
+    </ul>
+  </div>
+  <div class="col">
+    <h4>Follow Us</h4>
+    <ul>
+      <li>Instagram</li><li>LinkedIn</li><li>Twitter</li><li>Twitter</li>
+    </ul>
+  </div>
+  <div class="col">
+    <h4>Terms &amp; Policies</h4>
+    <ul>
+      <li>3496 Firms Isle STE 201 Dhago, B 60641</li>
+      <li>323.456.789.00</li>
+      <li>info@elementum.com</li>
+    </ul>
+  </div>
+  <div class="copy">©2022 Elementum. All rights reserved.</div>
+</footer>
+
+</body>
+</html>
